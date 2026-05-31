@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureMe — A Conversation with Your Future Self</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%237c8cff'><path d='M12 2l3 6.5 6.5 3-6.5 3-3 6.5-3-6.5-6.5-3 6.5-3z'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+  <div class="orb three"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l3 6.5 6.5 3-6.5 3-3 6.5-3-6.5-6.5-3 6.5-3z"/>
+          </svg>
+        </div>
+        <span>Future<span class="brand-me">Me</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#create">Create</a>
+        <a href="#chat">Chat</a>
+        <a href="#ai-hack">AI Hack</a>
+      </nav>
+      <a class="btn" href="#create">Start Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="pill"><span class="dot"></span> "The best way to predict the future is to create it."</div>
+          <h1 class="headline">Meet the version of you <span class="text-gradient">who already made it.</span></h1>
+          <p class="subheadline">
+            FutureMe helps you reflect, plan, and receive advice from the person you are becoming.
+          </p>
+          <div class="hero-actions">
+            <a href="#create" class="btn">Create My FutureMe</a>
+            <a href="#how-it-works" class="btn secondary">See How It Works</a>
+          </div>
+        </div>
+
+        <div class="glass-card hero-preview reveal">
+          <div class="preview-top">
+            <div class="mini-window" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="preview-badge">AI Reflection • Live Build</div>
+          </div>
+          <div class="message-card">
+            <div class="status"><span class="live"></span> FutureMe generated • 4 seconds ago</div>
+            <h3>Message from Future You</h3>
+            <p>“You are closer than you think. But your current habits need to match your future identity.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="pill"><span class="dot"></span> Personal Growth</div>
+            <h2 class="section-title" style="margin-top:14px;">Your goals, fears, and next move in one place.</h2>
+          </div>
+          <p class="section-copy">A premium reflection loop designed to turn uncertainty into a clear identity shift.</p>
+        </div>
+        <div class="three-grid">
+          <article class="info-card reveal">
+            <div class="card-kicker">01 • AI Reflection</div>
+            <h3>Your goals</h3>
+            <p>Tell FutureMe what you want to become.</p>
+          </article>
+          <article class="info-card reveal">
+            <div class="card-kicker">02 • Truth First</div>
+            <h3>Your fears</h3>
+            <p>Be honest about what is stopping you.</p>
+          </article>
+          <article class="info-card reveal">
+            <div class="card-kicker">03 • Clarity</div>
+            <h3>Your next move</h3>
+            <p>Get a clear message from your future self.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="create">
+      <div class="container app-shell">
+        <div class="section-heading reveal">
+          <div>
+            <div class="pill"><span class="dot"></span> Live Build</div>
+            <h2 class="section-title" style="margin-top:14px;">Create your future identity.</h2>
+          </div>
+          <p class="section-copy">Fill this in and let FutureMe speak back with a message that feels specific, emotional, and real.</p>
+        </div>
+
+        <div class="app-panel reveal">
+          <div class="app-grid">
+            <div class="form-card">
+              <form id="futureForm" class="form-grid" novalidate>
+                <div class="split-2">
+                  <div>
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text" placeholder="Haaswith" />
+                  </div>
+                  <div>
+                    <label for="age">Your current age</label>
+                    <input id="age" name="age" type="number" min="1" max="120" placeholder="20" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="goal">Your dream / goal</label>
+                  <textarea id="goal" name="goal" placeholder="Build a startup that changes how people reflect and grow..."></textarea>
+                </div>
+
+                <div>
+                  <label for="struggle">What are you struggling with right now?</label>
+                  <textarea id="struggle" name="struggle" placeholder="Lack of clarity, distraction, fear of failure..."></textarea>
+                </div>
+
+                <div>
+                  <label for="vision">Where do you want to be in 1 year?</label>
+                  <textarea id="vision" name="vision" placeholder="Launching, consistent, and confident with visible progress..."></textarea>
+                </div>
+
+                <div class="custom-select-wrapper">
+                  <label for="tone">Choose your FutureMe tone</label>
+                  <select id="tone" name="tone" style="display: none;">
+                    <option value="Motivational">Motivational</option>
+                    <option value="Brutally Honest">Brutally Honest</option>
+                    <option value="Calm Mentor">Calm Mentor</option>
+                    <option value="CEO Mode">CEO Mode</option>
+                  </select>
+                  <div class="custom-select" id="customToneSelect">
+                    <div class="custom-select-trigger">
+                      <span>Motivational</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </div>
+                    <div class="custom-options-container">
+                      <div class="custom-option selected" data-value="Motivational">Motivational</div>
+                      <div class="custom-option" data-value="Brutally Honest">Brutally Honest</div>
+                      <div class="custom-option" data-value="Calm Mentor">Calm Mentor</div>
+                      <div class="custom-option" data-value="CEO Mode">CEO Mode</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn">Generate My FutureMe</button>
+                  <button type="button" id="fillDemo" class="btn ghost">Load Demo</button>
+                </div>
+
+                <div class="helper">A short loading state will appear before the result is generated. Required fields are validated cleanly.</div>
+                <div id="errorBox" class="error"></div>
+                <div id="loadingState" class="loading"><div class="spinner"></div><span>Creating your future identity…</span></div>
+              </form>
+            </div>
+
+            <div class="result-panel" aria-live="polite">
+              <div id="resultEmpty" class="result-empty">
+                <div>
+                  <div class="pill" style="margin-bottom:14px;"><span class="dot"></span> Message Preview</div>
+                  <h3 style="margin:0 0 10px;">Your FutureMe result will appear here.</h3>
+                  <p style="margin:0; color:rgba(255,255,255,0.6);">Create a message to reveal your future identity, next moves, and one habit to start today.</p>
+                </div>
+              </div>
+
+              <div id="resultContent" class="result-content">
+                <div class="result-head">
+                  <div>
+                    <div class="result-kicker">Generated message</div>
+                    <h3>Message from your FutureMe</h3>
+                  </div>
+                  <div class="pill"><span class="dot"></span> Personalized</div>
+                </div>
+                <p id="futureMessage" style="color:rgba(255,255,255,0.82); line-height:1.8; margin:0; font-size:1rem;"></p>
+
+                <div>
+                  <h3 style="margin-top:2px; font-size:1.15rem;">Your Future Identity</h3>
+                  <div class="identity-grid" id="identityGrid"></div>
+                </div>
+
+                <div>
+                  <h3 style="margin-top:2px; font-size:1.15rem;">Your Next 3 Moves</h3>
+                  <div class="next-moves" id="nextMoves"></div>
+                </div>
+
+                <div>
+                  <h3 style="margin-top:2px; font-size:1.15rem;">One Habit to Start Today</h3>
+                  <div class="habit" id="habitBox"></div>
+                </div>
+
+                <div>
+                  <h3 style="margin-top:2px; font-size:1.15rem;">Future Warning</h3>
+                  <div class="warning-box" id="warningBox"></div>
+                </div>
+
+                <div>
+                  <h3 style="margin-top:2px; font-size:1.15rem;">Daily Mantra</h3>
+                  <div class="mantra-box" id="mantraBox"></div>
+                </div>
+
+                <div class="result-actions" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px;">
+                  <button id="copyResultBtn" class="btn secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <span>Copy Result</span>
+                  </button>
+                  <button id="regenerateBtn" class="btn ghost">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+                    <span>Regenerate</span>
+                  </button>
+                  <button id="startChatBtn" class="btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    <span>Start Chat with FutureMe</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chat">
+      <div class="container">
+        <div class="chat-panel reveal">
+          <div class="pill"><span class="dot"></span> Ask your future self anything</div>
+          <h2 class="chat-title" style="margin-top:14px; font-size: clamp(1.8rem, 3vw, 2.5rem);">Chat feels personal, direct, and premium.</h2>
+          <p class="section-copy">A calm AI companion built for founders, creators, and anyone who wants a sharper inner dialogue.</p>
+          <div class="chat-wrap">
+            <!-- Chat history messages will render here dynamically -->
+          </div>
+          <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="Ask your FutureMe anything..." />
+            <button id="sendChatBtn" class="btn">
+              <span>Send</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-hack">
+      <div class="container">
+        <div class="hack-panel reveal">
+          <div class="pill"><span class="dot"></span> Prompt Engineering Hacks</div>
+          <h2 class="hack-title" style="margin-top:14px; font-size: clamp(1.8rem, 3vw, 2.5rem);">Three prompts that make AI feel useful, not generic.</h2>
+          <p class="section-copy">Use identity, constraint, and reverse fear framing to turn vague advice into practical direction.</p>
+          <div class="hack-grid">
+            <div class="hack-item">
+              <div class="hack-index">1</div>
+              <h3>Identity Prompting</h3>
+              <p>Don’t ask AI what to do. Ask it to respond as the future version of you who already solved the problem.</p>
+            </div>
+            <div class="hack-item">
+              <div class="hack-index">2</div>
+              <h3>Constraint Prompting</h3>
+              <p>Add limits like time, budget, energy, and skill level to get practical answers.</p>
+            </div>
+            <div class="hack-item">
+              <div class="hack-index">3</div>
+              <h3>Reverse Fear Prompting</h3>
+              <p>Ask AI what mistake your future self would warn you about today.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="final-panel reveal">
+          <div class="pill" style="margin: 0 auto 16px;"><span class="dot"></span> Personal Growth • AI Reflection</div>
+          <h2 class="final-title">You did not just build a page. You built a mirror.</h2>
+          <p>FutureMe turns AI from a tool into a personal growth experience.</p>
+          <div class="final-actions">
+            <button id="shareBtn" class="btn">Share My FutureMe</button>
+            <a href="#create" class="btn secondary">Create Another</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">FutureMe • Built for self-reflection and personal growth.</div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <div id="toastText">Your FutureMe moment is ready to share.</div>
+    <small>FutureMe • Live Build</small>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

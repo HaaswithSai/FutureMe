@@ -1,5 +1,6 @@
-// Setup API Base URL dynamically
-const API_BASE = window.location.origin.includes('localhost:5000') || window.location.origin.includes('127.0.0.1:5000')
+// Setup API Base URL dynamically (relative path for production deployments, local port fallback for local front-end servers)
+const API_BASE = window.location.port === '5000' || 
+                 (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1' && window.location.protocol !== 'file:')
   ? ''
   : 'http://localhost:5000';
 

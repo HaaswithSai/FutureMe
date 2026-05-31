@@ -79,8 +79,8 @@ Receives user details and returns a structured reflection package.
 - **Request Body Format:**
   ```json
   {
-    "name": "Nitish",
-    "age": "23",
+    "name": "Haaswith",
+    "age": "20",
     "goal": "Build a successful AI startup",
     "struggle": "Lack of consistency",
     "oneYearVision": "Running a profitable AI company",
@@ -112,8 +112,8 @@ Fulfills ongoing conversation with FutureMe using existing profile context.
   ```json
   {
     "userProfile": {
-      "name": "Nitish",
-      "age": "23",
+      "name": "Haaswith",
+      "age": "20",
       "goal": "Build a successful AI startup",
       "struggle": "Lack of consistency",
       "oneYearVision": "Running a profitable AI company",
